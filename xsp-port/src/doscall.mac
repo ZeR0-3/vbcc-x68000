@@ -1,0 +1,2 @@
+* doscall.mac - vasm replacement for HAS's doscall.mac (XSP port)
+* The XSP sources include this file but use no DOS call from it.

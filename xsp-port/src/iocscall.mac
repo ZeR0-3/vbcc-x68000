@@ -1,0 +1,11 @@
+* iocscall.mac - vasm replacement for HAS's iocscall.mac (XSP port)
+* Only _B_SUPER is used by the XSP sources (6 call sites).
+_B_SUPER	equ	$81
+_ADPCMMOD	equ	$67	; standard IOCS ADPCM mode call (PCM8A hooks it)
+
+* HAS built-in pseudo-op:  iocs <callname>
+* expands to loading d0 with the call number and trap #15.
+iocs	macro
+	move.l	#\1,d0
+	trap	#15
+	endm

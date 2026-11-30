@@ -1,0 +1,4 @@
+-cc=vbccm68k -quiet -I/home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/include %s -o=%s %s
+-as=vasmm68k_mot -quiet -Fvobj %s -o %s
+-ld=vlink -bxfile -e _start /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/startup_pdclib.o %s %s /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/iocswrap.o /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/doslib.o /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/pdclib.a /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/vc.lib /home/hatch/workspace/tools/vbcc-x68k/targets/x68kpd/msoft.lib -o %s
+-rm=rm -f %s

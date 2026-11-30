@@ -1,0 +1,5 @@
+-cc=vbccm68k -quiet -IB: %s -o=%s %s
+-as=vasmm68k -quiet -Fvobj %s -o %s
+-ld=vlink -bxfile -e _start B:STARTUPP.O %s %s B:DOSWRAP.O A:SUPPORT.O -o %s
+-rm=RM %s
+-notmpfile

@@ -1,0 +1,4 @@
+-cc=vbccm68k -quiet %s -o=%s %s
+-as=vasmm68k_mot -quiet -Fvobj %s -o %s
+-ld=vlink -bxfile -e _start /home/hatch/workspace/tools/vbcc-x68k/targets/x68k/startup.o %s %s /home/hatch/workspace/tools/vbcc-x68k/targets/x68k/iocswrap.o /home/hatch/workspace/tools/vbcc-x68k/targets/x68k/dosglue.o /home/hatch/workspace/tools/vbcc-x68k/targets/x68k/minilib.o /home/hatch/workspace/tools/vbcc-x68k/targets/x68k/vc.lib -o %s
+-rm=rm -f %s
